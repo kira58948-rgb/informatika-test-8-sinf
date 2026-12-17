@@ -1,0 +1,1 @@
+# informatika-test-8-sinf
